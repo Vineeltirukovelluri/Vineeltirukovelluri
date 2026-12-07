@@ -1,4 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Vineel%20Tirukovelluri&fontColor=ffffff&fontSize=44&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Cloud%20%7C%20Hackathon%20Builder&descAlignY=58&descSize=18" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,100:6366f1&height=200&section=header&text=Vineel%20Tirukovelluri&fontColor=ffffff&fontSize=44&fontAlignY=38" width="100%" />
 
 <div align="center">
 
